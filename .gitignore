@@ -1,5 +1,6 @@
 __pycache__/
 Src/
+Notebooks/Comparison-Results/
 *.pyc
 .env
 .vscode
