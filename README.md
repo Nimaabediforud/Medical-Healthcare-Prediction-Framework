@@ -114,9 +114,6 @@ Medical-Healthcare-Prediction-Framework/
 │   │       ├── REG-ML-EXT2.ipynb
 │   │       └── REG-ANN-EXT2.ipynb
 │   │
-│   ├── Comparison-Results/
-│   │   ├── Comparison-Results.ipynb
-│   │   └── comparison_results.py
 │   │
 │   └── utils.py
 │
